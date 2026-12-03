@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "firefragments",
+  "version": "${version}",
+  "name": "Fire Fragments",
+  "description": "Fuse with Fire Fragments to unlock pyrokinetic abilities.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.firefragments.FireFragmentsMod"
+    ],
+    "client": [
+      "com.firefragments.FireFragmentsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
